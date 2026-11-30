@@ -66,7 +66,6 @@ def contact(lang, depth):
 <a class="btn solid" href="mailto:{SITE['email']}">{SITE['email']} ↗</a>
 <a class="btn" href="{SITE['linkedin']}" target="_blank" rel="noopener">LinkedIn ↗</a>
 <a class="btn" href="{SITE['behance']}" target="_blank" rel="noopener">Behance ↗</a>
-<a class="btn" href="{prefix(None, depth)}assets/cv/{'Maria_Jose_Barney_CV_Product_Designer_Nu_ENG' if lang=='en' else 'Maria_Jose_Barney_CV_Product_Designer_2026_ESP'}.pdf" target="_blank" rel="noopener">{'CV (PDF)' if lang=='en' else 'Hoja de vida (PDF)'} ↓</a>
 </div>
 <div class="fine"><span>{t(c['fine_l'], lang)}</span><span>{t(c['fine_r'], lang)}</span></div>
 </div></section>
